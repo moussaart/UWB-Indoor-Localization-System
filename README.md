@@ -63,15 +63,5 @@ Special thanks to our funders and partners:
 
 If you use this work or references from it in your research, please cite:
 
-```bibtex
-@inproceedings{taha2025aekf,
-  title={NA-AEKF: A NLOS-Aware Adaptive Extended Kalman Filter for Robust Indoor Localization},
-  author={Taha, Moussa and Berder, Olivier and Courtay, Antoine and Le Gentil, Micka{"e}l},
-  booktitle={2025 21th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)},
-  pages={1--6},
-  year={2025},
-  organization={IEEE}
-}
-```
-
+- Taha, M., Berder, O., Courtay, A., & Le Gentil, M. (2025, October). NA-AEKF: A NLOS-Aware Adaptive Extended Kalman Filter for Robust Indoor Localization. In 2025 21th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob) (pp. 1-6). IEEE.
 - K. Bregar, A. Hrovat, and M. Mohorcic, "Nlos channel detection with multilayer perceptron in low-rate personal area networks for indoor localization accuracy improvement," in *Proceedings of the 8th Jožef Stefan International Postgraduate School Students' Conference*, Ljubljana, Slovenia, vol. 31, 2016, pp. 1–8.
